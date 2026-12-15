@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
 | [0704-binary-search](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0213-house-robber-ii](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0213-house-robber-ii) |
+| [0746-min-cost-climbing-stairs](https://github.com/TashyCashy/LeetCode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
 ## Memoization
 |  |
 | ------- |
